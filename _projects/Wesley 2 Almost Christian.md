@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 'Sermon 2: “The Almost Christian”'
+title: "Sermon 2: “The Almost Christian”"
 description: John Wesley
 img:
 importance: 3
@@ -14,6 +14,7 @@ Oxford at the time was very committed to the High Church flavor of the Church of
 Wesley takes as his jumping off point a comment from Agrippa to Paul. Wesley follows the KJV in translating this odd Greek construction with, “Almost thou persuadest me to be a Christian” (Acts 26:28 KJV). Wesley, so thoroughly obsessed with real, genuine, full-blooded Christianity was undoubtedly inspired by this small moment in Acts. Wesley nearly ignores the story in which this line is embedded in the remainder of the sermon, and instead he spends the whole message wrestling with this notion of what an “almost” Christian would be, versus an altogether Christian.
 
 ## The Almost Christian
+
 Wesley has high expectations for real Christianity. The rhetorical power in this sermon starts with the way he builds up an incredibly high expectation for nominal Christians!
 
 First, an almost Christian must be at least as good as a virtuous pagan. I think Wesley overestimates the goodness of at least typical Greco-Roman pagans from the classical period, but you can already get the sense of what he’s rhetorically building here. His audience would have recognized the pagan philosophers under this heading, including Platonists, Aristotelians, Stoics, and Epicureans like Horace whom he quotes a few paragraphs down.
@@ -25,11 +26,13 @@ Finally, an almost Christian is not only generically good like a virtuous pagan,
 Wesley at this point has built a brilliant rhetorical “itch” that demands to be scratched! How can someone have all that and be only almost a Christian? Before answering, Wesley acknowledges that his is, in fact, where he was until only recently. What, then, is an altogether Christian?
 
 ## The Altogether Christian
+
 First, an altogether Christian loves God. This is no mere sentiment or idea. It is a total love for God, above all things and persons in the world. Second, an altogether Christian loves their neighbor. This includes the seeking of the good of all persons, including our own enemies and God’s enemies as well!
 
-Third - and here’s the kicker - the altogether Christian has faith. Such faith is the ground of the rest. In fact, if it is genuine, such faith must lead to the visible fruit of all that has come before. 
+Third - and here’s the kicker - the altogether Christian has faith. Such faith is the ground of the rest. In fact, if it is genuine, such faith must lead to the visible fruit of all that has come before.
 
 ## Am I of That Number?
+
 Wesley closes with a bold challenge: which column do you fall under? Are you even an almost Christian? Are you even as good as the wise pagans? Do you even look like a Christian on the outside? Are you even sincere? Have you even gone that far? But even if you have, none of these things make a Christian!
 
 A real Christian loves God and neighbor and has faith in God. Do you?
