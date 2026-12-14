@@ -28,4 +28,4 @@ Most importantly, I love being married to Stephanie and being the dad to our two
 
 <!-- Protected email link: the address is split into two attributes so it never appears whole in the HTML; al_email_protect's script rejoins it and copies it on click. -->
 
-<a href="#" class="al-email-protect" data-eu="{{ site.contact_email_user }}" data-ed="{{ site.contact_email_domain }}">Contact me (click to copy)</a>
+<a href="#" class="al-email-protect contact-button" data-eu="{{ site.contact_email_user }}" data-ed="{{ site.contact_email_domain }}">Contact me (click to copy email)</a>
