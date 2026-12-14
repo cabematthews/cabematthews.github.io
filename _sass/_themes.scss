@@ -206,3 +206,18 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+// -----------------------------------------------------------------------------
+// Site-specific tweaks (cabematthews.com)
+// -----------------------------------------------------------------------------
+
+// CV entry lists: hide the default list bullets next to the date badges.
+.cv ul.list-group {
+  list-style: none;
+  padding-left: 0;
+}
+
+// Wesley notes cards: titles in the theme color, as on the pre-v1 site.
+.projects .card .card-title {
+  color: var(--global-theme-color);
+}
