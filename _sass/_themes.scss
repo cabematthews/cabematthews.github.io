@@ -216,6 +216,41 @@ html[data-theme-setting="light"] {
   list-style: none;
 }
 
+// CV entries: give each entry its own block (spacing plus a divider between
+// entries) so the date and location sit clearly with the entry they belong to.
+.cv ul.list-group > li {
+  padding: 1rem 0;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.cv ul.list-group > li:first-child {
+  padding-top: 0.25rem;
+  border-top: 0;
+}
+
+.cv ul.list-group > li:last-child {
+  padding-bottom: 0;
+}
+
+// Drop the hairlines inside the date column and the extra space under the location.
+.cv .date-column .table-cv td {
+  border: 0;
+  padding: 0;
+}
+
+.cv .date-column .location {
+  margin: 0.4rem 0 0;
+}
+
+// Line the entry title up with the top of the date badge.
+.cv ul.list-group > li h6 {
+  margin-top: 0;
+}
+
+.cv ul.list-group > li h6:last-child {
+  margin-bottom: 0;
+}
+
 // Wesley notes cards: titles in the theme color, as on the pre-v1 site.
 .projects .card .card-title {
   color: var(--global-theme-color);
