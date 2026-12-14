@@ -277,3 +277,38 @@ a.contact-button {
     text-decoration: none;
   }
 }
+
+// CV on phones: the date column is too narrow to stack in, so put the date badge
+// and location on one line above the entry, aligned with the title.
+@media (max-width: 767.98px) {
+  .cv .date-column {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .cv .date-column .table-cv tbody {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.6rem;
+  }
+
+  .cv .date-column .table-cv tr,
+  .cv .date-column .table-cv td {
+    display: block;
+  }
+
+  .cv .date-column .location {
+    margin: 0;
+  }
+
+  .cv .date-column + div {
+    margin-top: 0.5rem !important;
+  }
+
+  .cv ul.list-group > li h6 {
+    margin-left: 0 !important;
+  }
+}
