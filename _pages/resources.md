@@ -6,6 +6,6 @@ nav: true
 nav_order: 3
 dropdown: true
 children:
-  - title: William Burt Pope edition
+  - title: William Burt Pope
     permalink: /wbpope/
 ---
