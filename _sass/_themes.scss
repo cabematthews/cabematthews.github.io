@@ -315,7 +315,7 @@ a.contact-button {
 }
 
 // Methodist Library's shield beside its link in the resources dropdown.
-.navbar .dropdown-item[href$="/methodistlibrary/"] {
+.navbar .dropdown-item[href*="methodistlibrary"] {
   display: flex;
   align-items: center;
   gap: 0.5rem;
