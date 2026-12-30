@@ -313,3 +313,18 @@ a.contact-button {
     margin-left: 0 !important;
   }
 }
+
+// Methodist Library's shield beside its link in the resources dropdown.
+.navbar .dropdown-item[href$="/methodistlibrary/"] {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  &::before {
+    content: "";
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    background: url("../img/methodist-library.svg") center / contain no-repeat;
+  }
+}
